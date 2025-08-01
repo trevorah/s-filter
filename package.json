@@ -1,0 +1,31 @@
+{
+  "name": "s-filter",
+  "version": "1.0.0",
+  "description": "Filter items in a stream",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "stream",
+    "filter",
+    "transform",
+    "web-streams"
+  ],
+  "author": "Andy Trevorah",
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
